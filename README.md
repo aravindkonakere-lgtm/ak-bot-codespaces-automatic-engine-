@@ -1,4 +1,4 @@
-# Chatterly Discord Bot
+# AK_pirate Discord Bot
 
 Chatterly is a friendly, engaging Discord bot powered by OpenAI's GPT models. It maintains conversation history per user to provide context-aware responses.
 
